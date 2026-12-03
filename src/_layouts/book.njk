@@ -10,13 +10,13 @@ eleventyComputed:
   <meta property="og:image:height" content="630">
 {% endblock %}
 
+{# Everything we need for the sidebar books displays #}
 {% from "bookCardMacro.njk" import bookCard %}
 
 {% set curSeries = series | booksBySeries(collections.books) %}
 {% set currentNumber = seriesNumber | float %}
 {% set prevBook = null %}
 {% set nextBook = null %}
-{% set bookTrivia = trivia | triviaForBook(title, author) %}
 
 {% for book in curSeries %}
   {% set bookNum = book.data.seriesNumber | float %}
@@ -41,6 +41,9 @@ eleventyComputed:
   genre: genre,
   subgenre: subgenre
 } %}
+
+{# Get sets for displaying trivia and similar books #}
+{% set bookTrivia = trivia | triviaForBook(title, author) %}
 
 <main class="books-page">
 
@@ -157,8 +160,13 @@ eleventyComputed:
 
           <p class="book-fact">
             <strong>Genre:</strong>
-            {{ genre }}
-            {% if subgenre %} / {{ subgenre }}
+            <a class="book-link" href="/books/?genre={{ genre | lower | urlencode }}">
+              {{ genre }}
+            </a>
+            {% if subgenre %} / 
+            <a class="book-link" href="/books/?genre={{ subgenre | lower | urlencode }}">
+                {{ subgenre }}
+              </a>
             {% endif %}
           </p>
 
@@ -295,6 +303,24 @@ eleventyComputed:
             {% endfor %}
           </div>
         </details>
+      </section>
+    {% endif %}
+
+    <!-- ===== Similar books Section ===== -->
+    {% set bookRecs = similarBooks | recommendationsForBook(bookSlug, collections.books) %}
+    {% if bookRecs | length %}
+      <section class="book-recs-section">
+        <h2 class="section-title">Similar Books</h2>
+        <div class="book-grid">
+          {% for item in bookRecs %}
+            <div class="card book-card">
+              {{ bookCard(item.book) }}
+              {% if item.description %}
+                <p class="book-rec-description">{{ item.description }}</p>
+              {% endif %}
+            </div>
+          {% endfor %}
+        </div>
       </section>
     {% endif %}
 

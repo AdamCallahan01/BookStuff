@@ -2878,5 +2878,149 @@ export default [
     "answer": "Mustang",
     "difficulty": "Easy",
     "random": true
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Golden Son",
+    "question": "What is the name of Adrius' elder brother?",
+    "answer": "Claudius",
+    "difficulty": "Hard",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Golden Son",
+    "question": "What is the capital of Mars?",
+    "answer": "Agea",
+    "difficulty": "Easy",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Golden Son",
+    "question": "How does the Society refer to Eo?",
+    "answer": "Persephone",
+    "difficulty": "Medium",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Golden Son",
+    "question": "What post did Lorn hold?",
+    "answer": "Rage Knight",
+    "difficulty": "Easy",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Golden Son",
+    "question": "What is the crest of the family Andromedus?",
+    "answer": "Pegasus",
+    "difficulty": "Medium",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Golden Son",
+    "question": "What is Lorn au Arcos' fighting style?",
+    "answer": "Willow Way",
+    "difficulty": "Hard",
+    "random": false
+  },
+  {
+    "series": "Dragon Wing",
+    "author": "Margaret Weis, Tracy Hickman",
+    "title": "The Death Gate Cycle",
+    "question": "What do people call the dwarves?",
+    "answer": "Gegs",
+    "difficulty": "Easy",
+    "random": true
+  },
+  {
+    "series": "#REF!",
+    "author": "Margaret Weis, Tracy Hickman",
+    "title": "Dragon Wing",
+    "question": "What is the massive machine in the Low Realm?",
+    "answer": "Kicksey-Winsey",
+    "difficulty": "Medium",
+    "random": true
+  },
+  {
+    "series": "The Death Gate Cycle",
+    "author": "Margaret Weis, Tracy Hickman",
+    "title": "Dragon Wing",
+    "question": "What is Hugh's profession?",
+    "answer": "Assassin",
+    "difficulty": "Easy",
+    "random": true
+  },
+  {
+    "series": "The Death Gate Cycle",
+    "author": "Margaret Weis, Tracy Hickman",
+    "title": "Dragon Wing",
+    "question": "Where does Sinistrad live?",
+    "answer": "Castle Sinister",
+    "difficulty": "Hard",
+    "random": true
+  },
+  {
+    "series": "The Death Gate Cycle",
+    "author": "Margaret Weis, Tracy Hickman",
+    "title": "Dragon Wing",
+    "question": "What tier of magic does Sinistrad wield?",
+    "answer": "7th house",
+    "difficulty": "Hard",
+    "random": true
+  },
+  {
+    "series": "The Death Gate Cycle",
+    "author": "Margaret Weis, Tracy Hickman",
+    "title": "Dragon Wing",
+    "question": "Who is Limbeck's girlfriend?",
+    "answer": "Jarre",
+    "difficulty": "Medium",
+    "random": true
+  },
+  {
+    "series": "The Death Gate Cycle",
+    "author": "Margaret Weis, Tracy Hickman",
+    "title": "Dragon Wing",
+    "question": "Who is the Geg leader?",
+    "answer": "High Froman",
+    "difficulty": "Easy",
+    "random": true
+  },
+  {
+    "series": "The Death Gate Cycle",
+    "author": "Margaret Weis, Tracy Hickman",
+    "title": "Dragon Wing",
+    "question": "Who rules the humans?",
+    "answer": "King Stephen",
+    "difficulty": "Medium",
+    "random": true
+  },
+  {
+    "series": "The Death Gate Cycle",
+    "author": "Margaret Weis, Tracy Hickman",
+    "title": "Dragon Wing",
+    "question": "Who raised Hugh as a child?",
+    "answer": "Kir Monks",
+    "difficulty": "Medium",
+    "random": true
+  },
+  {
+    "series": "The Death Gate Cycle",
+    "author": "Margaret Weis, Tracy Hickman",
+    "title": "Dragon Wing",
+    "question": "What is the main continent in the Low Realm?",
+    "answer": "Drevlin",
+    "difficulty": "Hard",
+    "random": true
   }
 ];
