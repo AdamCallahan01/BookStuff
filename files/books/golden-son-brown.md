@@ -17,17 +17,17 @@ genre: "Science Fiction"
 subgenre: "Dystopian"
 isbn: "9780345539823"
 bookOwned: true
-hasSummary: false
+hasSummary: true
 summarySlug: "golden-son-brown-summary"
 summarySlugLink: "[[golden-son-brown-summary]]"
 hasScore: true
-latestScore: 0
+latestScore: 7
 readCount: 1
-averageScore: 0
-allScores: [0]
+averageScore: 7
+allScores: [7]
 readSlugs: ["golden-son-brown-1"]
 readSlugsLinks: ["[[golden-son-brown-1]]"]
-currentRead: true
+currentRead: false
 coverSlug: "golden-son-brown-cover"
 ---
 

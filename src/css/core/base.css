@@ -1,30 +1,32 @@
 body {
-  margin: 0;
+	margin: 0;
 
-  font-family: Inter, system-ui, sans-serif;
+	font-family: Inter, system-ui, sans-serif;
 
-  background: var(--surface-2);
+	background: var(--surface-2);
 
-  color: var(--text-1);
+	color: var(--text-1);
+
+	padding-bottom: 10vh;
 }
 
 a {
-  color: var(--blue-7);
-  text-decoration: none;
+	color: var(--blue-7);
+	text-decoration: none;
 }
 
 a:hover {
-  text-decoration: underline;
+	text-decoration: underline;
 }
 
 .site-shell {
-  min-height: 100vh;
+	min-height: 100vh;
 
-  background: var(--surface-2);
+	background: var(--surface-2);
 }
 
 *,
 *::before,
 *::after {
-  box-sizing: border-box;
+	box-sizing: border-box;
 }

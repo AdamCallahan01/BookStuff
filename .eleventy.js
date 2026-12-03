@@ -210,6 +210,77 @@ export default function (eleventyConfig) {
 		trivia.filter((t) => t.title === title && t.author === author),
 	);
 
+	// Similar books filter
+	// eleventyConfig.addFilter("recommendationsForBook", (recs, bookSlug, books) => {
+	// 	const list = recs?.[bookSlug];
+	// 	if (!Array.isArray(list) || !list.length) return [];
+
+	// 	const bySlug = new Map();
+	// 	for (const b of books) {
+	// 		if (b.data.bookSlug) bySlug.set(b.data.bookSlug, b);
+	// 	}
+
+	// 	return [...list]
+	// 		.sort((a, b) => (Number(a.rank) || 999) - (Number(b.rank) || 999))
+	// 		.map((r) => {
+	// 			const book = bySlug.get(r.recSlug);
+	// 			if (!book) {
+	// 				console.warn(`[recs] "${bookSlug}" -> no book with bookSlug "${r.recSlug}"`);
+	// 				return null;
+	// 			}
+	// 			return { book, description: r.description || "" };
+	// 		})
+	// 		.filter(Boolean);
+	// });
+
+	// Recommendations filter (own recs first, then inherit from the series)
+	eleventyConfig.addFilter("recommendationsForBook", (recs, bookSlug, books) => {
+		if (!recs || !Array.isArray(books)) return [];
+
+		const bySlug = new Map();
+		for (const b of books) {
+			if (b.data.bookSlug) bySlug.set(b.data.bookSlug, b);
+		}
+
+		const hasRecs = (slug) => Array.isArray(recs[slug]) && recs[slug].length > 0;
+
+		// A book with its own recs always uses them
+		let sourceSlug = hasRecs(bookSlug) ? bookSlug : null;
+
+		// Otherwise borrow from another book in the same series
+		if (!sourceSlug) {
+			const series = bySlug.get(bookSlug)?.data.series;
+
+			if (series && series !== "N/A") {
+				const seriesNum = (b) => {
+					const n = Number(b.data.seriesNumber);
+					return Number.isFinite(n) ? n : Infinity;
+				};
+
+				const donor = books
+					.filter((b) => b.data.series === series && hasRecs(b.data.bookSlug))
+					.sort((a, b) => seriesNum(a) - seriesNum(b))[0];
+
+				if (donor) sourceSlug = donor.data.bookSlug;
+			}
+		}
+
+		if (!sourceSlug) return [];
+
+		return [...recs[sourceSlug]]
+			.sort((a, b) => (Number(a.rank) || 999) - (Number(b.rank) || 999))
+			.filter((r) => r.recSlug !== bookSlug) // never recommend a book to itself
+			.map((r) => {
+				const book = bySlug.get(r.recSlug);
+				if (!book) {
+					console.warn(`[recs] "${sourceSlug}" -> no book with bookSlug "${r.recSlug}"`);
+					return null;
+				}
+				return { book, description: r.description || "" };
+			})
+			.filter(Boolean);
+	});
+
 	// Truthy filter
 	eleventyConfig.addFilter("filterTruthy", function (collection, attribute) {
 		if (!Array.isArray(collection)) return [];

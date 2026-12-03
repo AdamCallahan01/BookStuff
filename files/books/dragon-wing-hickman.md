@@ -18,17 +18,17 @@ subgenre: "Epic"
 isbn: "9780553286397"
 narrator: "Fajer Al-Kaisi"
 bookOwned: true
-hasSummary: false
+hasSummary: true
 summarySlug: "dragon-wing-hickman-summary"
 summarySlugLink: "[[dragon-wing-hickman-summary]]"
 hasScore: true
-latestScore: 0
+latestScore: 5.5
 readCount: 1
-averageScore: 0
-allScores: [0]
+averageScore: 5.5
+allScores: [5.5]
 readSlugs: ["dragon-wing-hickman-1"]
 readSlugsLinks: ["[[dragon-wing-hickman-1]]"]
-currentRead: true
+currentRead: false
 coverSlug: "dragon-wing-hickman-cover"
 ---
 
