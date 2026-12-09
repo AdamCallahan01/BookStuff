@@ -5,7 +5,7 @@ readSlug: "the-wandering-inn-aba-1"
 book: "[[the-wandering-inn-aba]]"
 readNumber: 1
 score: 9.5
-format: "Book"
+format: "Online"
 dateStarted: "5/26/2023"
 dateFinished: "6/9/2023"
 yearRead: 2023

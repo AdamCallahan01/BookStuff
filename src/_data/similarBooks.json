@@ -226,6 +226,16 @@
       "recSlug": "a-wizard-of-earthsea-guin",
       "rank": 3,
       "description": ""
+    },
+    {
+      "recSlug": "the-novice-matharu",
+      "rank": 4,
+      "description": ""
+    },
+    {
+      "recSlug": "on-lavender-tides-riddle",
+      "rank": 5,
+      "description": ""
     }
   ],
   "the-shadow-of-the-gods-gwynne": [
@@ -281,6 +291,11 @@
     {
       "recSlug": "son-of-the-black-sword-correia",
       "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "promise-of-blood-mcclellan",
+      "rank": 4,
       "description": ""
     }
   ],
@@ -371,6 +386,11 @@
     {
       "recSlug": "the-white-tower-wisehart",
       "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "ascendant-miller",
+      "rank": 4,
       "description": ""
     }
   ],
@@ -463,6 +483,1013 @@
     {
       "recSlug": "eragon-paolini",
       "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-final-empire-sanderson",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-dragonbone-chair-williams",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "the-hobbit-tolkien",
+      "rank": 4,
+      "description": ""
+    },
+    {
+      "recSlug": "blood-song-ryan",
+      "rank": 5,
+      "description": ""
+    },
+    {
+      "recSlug": "of-blood-and-fire-cahill",
+      "rank": 6,
+      "description": ""
+    }
+  ],
+  "a-wizard-of-earthsea-guin": [
+    {
+      "recSlug": "the-black-prism-weeks",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "blood-song-ryan",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-dragonbone-chair-williams",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-novice-matharu": [
+    {
+      "recSlug": "mark-of-the-fool-clarke",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "mother-of-learning-arc-1-kurmaic",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "furies-of-calderon-butcher",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "half-a-king-abercrombie": [
+    {
+      "recSlug": "prince-of-thorns-lawrence",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "malice-gwynne",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-false-prince-nielsen",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "scamps-scoundrels-ugland": [
+    {
+      "recSlug": "he-who-fights-with-monsters-shirtaloon",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-wandering-inn-aba",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-lies-of-locke-lamora-lynch",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "unsouled-wight": [
+    {
+      "recSlug": "the-umbral-storm-hutson",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-path-of-ascension-mantis",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "mark-of-the-fool-clarke",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "mother-of-learning-arc-1-kurmaic",
+      "rank": 4,
+      "description": ""
+    },
+    {
+      "recSlug": "the-rage-of-dragons-winter",
+      "rank": 5,
+      "description": ""
+    }
+  ],
+  "homeland-salvatore": [
+    {
+      "recSlug": "dragon-wing-hickman",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-crown-conspiracy-sullivan",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "free-the-darkness-kade",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "daughter-of-the-empire-wurts": [
+    {
+      "recSlug": "too-like-the-lightning-palmer",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "assassin-s-apprentice-hobb",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "blood-over-bright-haven-wang",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "babel-kuang": [
+    {
+      "recSlug": "blood-over-bright-haven-wang",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "between-two-fires-buehlman",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-will-of-the-many-islington",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "a-mark-of-kings-chmilenko": [
+    {
+      "recSlug": "of-blood-and-fire-cahill",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-white-tower-wisehart",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-crown-conspiracy-sullivan",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "ascendant-miller",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "dungeon-world-brooks": [
+    {
+      "recSlug": "shadeslinger-kirrin",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "level-up-or-die-thorne",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "one-more-last-time-ugland",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-thief-turner": [
+    {
+      "recSlug": "the-final-empire-sanderson",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-lies-of-locke-lamora-lynch",
+      "rank": 2,
+      "description": "Similar for an older audience"
+    },
+    {
+      "recSlug": "the-ruins-of-gorlan-flanagan",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "mark-of-the-thief-nielsen",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "the-lies-of-locke-lamora-lynch": [
+    {
+      "recSlug": "the-thousand-deaths-of-ardor-benn-whitesides",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-crown-conspiracy-sullivan",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "jade-city-lee",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "the-thief-turner",
+      "rank": 4,
+      "description": "Similar but more family friendly"
+    },
+    {
+      "recSlug": "the-palace-job-weekes",
+      "rank": 5,
+      "description": ""
+    }
+  ],
+  "good-omens-gaiman": [
+    {
+      "recSlug": "sixteen-ways-to-defend-a-walled-city-holt",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "guards-guards-pratchett",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-devils-abercrombie",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "tress-of-the-emerald-sea-sanderson": [
+    {
+      "recSlug": "project-hail-mary-weir",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "orconomics-pike",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "kings-of-the-wyld-eames",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-poppy-war-kuang": [
+    {
+      "recSlug": "blood-over-bright-haven-wang",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "babel-kuang",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "kings-of-paradise-nell",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "jade-city-lee",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "malice-gwynne": [
+    {
+      "recSlug": "black-sun-roanhorse",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-forgetting-moon-durfee",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-way-of-renegades-wall",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-lightning-thief-riordan": [
+    {
+      "recSlug": "eragon-paolini",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-iron-trial-clare",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "artemis-fowl-colfer",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "gregor-the-overlander-collins",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "one-more-last-time-ugland": [
+    {
+      "recSlug": "shadeslinger-kirrin",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "life-reset-kuznits",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-wandering-inn-aba",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "he-who-fights-with-monsters-shirtaloon",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "arcane-bronny": [
+    {
+      "recSlug": "harry-potter-and-the-sorcerer-s-stone-rowling",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-novice-matharu",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-white-tower-wisehart",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-sword-of-kaigen-wang": [
+    {
+      "recSlug": "jade-city-lee",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "assassin-s-apprentice-hobb",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "the-blade-itself-abercrombie": [
+    {
+      "recSlug": "the-way-of-renegades-wall",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-forgetting-moon-durfee",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "malice-gwynne",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "kings-of-paradise-nell",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "a-court-of-thorns-and-roses-maas": [
+    {
+      "recSlug": "a-sorcery-of-thorns-rogerson",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "empire-of-the-vampire-kristoff",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-cruel-prince-black",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "the-serpent-and-the-wings-of-night-broadbent",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "the-song-of-achilles-miller": [
+    {
+      "recSlug": "ariadne-saint",
+      "rank": 1,
+      "description": ""
+    }
+  ],
+  "into-the-labyrinth-bierce": [
+    {
+      "recSlug": "mark-of-the-fool-clarke",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "mother-of-learning-arc-1-kurmaic",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "sufficiently-advanced-magic-rowe",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "ascendant-miller": [
+    {
+      "recSlug": "eragon-paolini",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "a-mark-of-kings-chmilenko",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-white-tower-wisehart",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "furies-of-calderon-butcher",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "occultist-mayes": [
+    {
+      "recSlug": "life-reset-kuznits",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "ready-player-one-cline",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "dissonance-gonnella",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "court-of-assassins-quaintrell": [
+    {
+      "recSlug": "free-the-darkness-kade",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "blood-song-ryan",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "eragon-paolini": [
+    {
+      "recSlug": "ascendant-miller",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-white-tower-wisehart",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "of-blood-and-fire-cahill",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "sabriel-nix",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "sabriel-nix": [
+    {
+      "recSlug": "gideon-the-ninth-muir",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "howl-s-moving-castle-jones",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "orconomics-pike": [
+    {
+      "recSlug": "guards-guards-pratchett",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "sixteen-ways-to-defend-a-walled-city-holt",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "legends-lattes-baldree",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "guards-guards-pratchett": [
+    {
+      "recSlug": "sixteen-ways-to-defend-a-walled-city-holt",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "orconomics-pike",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "good-omens-gaiman",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "legends-lattes-baldree",
+      "rank": 4,
+      "description": ""
+    },
+    {
+      "recSlug": "the-hitchhiker-s-guide-to-the-galaxy-adams",
+      "rank": 5,
+      "description": ""
+    }
+  ],
+  "the-dragonet-prophecy-sutherland": [
+    {
+      "recSlug": "eragon-paolini",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "gregor-the-overlander-collins",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "the-priory-of-the-orange-tree-shannon": [
+    {
+      "recSlug": "black-sun-roanhorse",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-ninth-rain-williams",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "ender-s-game-card": [
+    {
+      "recSlug": "red-rising-brown",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "we-are-legion-we-are-bob-taylor",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "starship-troopers-heinlein",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "empire-of-silence-ruocchio": [
+    {
+      "recSlug": "hyperion-simmons",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "red-rising-brown",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-name-of-the-wind-rothfuss",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-name-of-the-wind-rothfuss": [
+    {
+      "recSlug": "the-lies-of-locke-lamora-lynch",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "blood-song-ryan",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-will-of-the-many-islington",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "empire-of-silence-ruocchio",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "gregor-the-overlander-collins": [
+    {
+      "recSlug": "the-lightning-thief-riordan",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "artemis-fowl-colfer",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "homeland-salvatore",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "life-reset-kuznits": [
+    {
+      "recSlug": "shadeslinger-kirrin",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "one-more-last-time-ugland",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "occultist-mayes",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "ritualist-krout": [
+    {
+      "recSlug": "dissonance-gonnella",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "cataclysm-hunter",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-path-of-ascension-mantis",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "warbreaker-sanderson": [
+    {
+      "recSlug": "the-tainted-cup-bennett",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "blood-over-bright-haven-wang",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "gideon-the-ninth-muir",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "sixteen-ways-to-defend-a-walled-city-holt": [
+    {
+      "recSlug": "guards-guards-pratchett",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "orconomics-pike",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "midnight-tides-erikson",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "a-darker-shade-of-magic-schwab": [
+    {
+      "recSlug": "neverwhere-gaiman",
+      "rank": 1,
+      "description": ""
+    }
+  ],
+  "gardens-of-the-moon-erikson": [
+    {
+      "recSlug": "hyperion-simmons",
+      "rank": 1,
+      "description": ""
+    }
+  ],
+  "best-served-cold-abercrombie": [
+    {
+      "recSlug": "the-way-of-renegades-wall",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-forgetting-moon-durfee",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "kings-of-paradise-nell",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "eleventh-cycle-ardalan",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "the-false-prince-nielsen": [
+    {
+      "recSlug": "the-thief-turner",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "red-rising-brown",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "sixteen-ways-to-defend-a-walled-city-holt",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "artemis-fowl-colfer": [
+    {
+      "recSlug": "ender-s-game-card",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "stardust-gaiman",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "sabriel-nix",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "dungeon-crawler-carl-dinniman": [
+    {
+      "recSlug": "orconomics-pike",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "going-postal-pratchett",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "he-who-fights-with-monsters-shirtaloon",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "unsouled-wight",
+      "rank": 4,
+      "description": ""
+    },
+    {
+      "recSlug": "shadeslinger-kirrin",
+      "rank": 5,
+      "description": ""
+    }
+  ],
+  "mother-of-learning-arc-1-kurmaic": [
+    {
+      "recSlug": "mark-of-the-fool-clarke",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "sufficiently-advanced-magic-rowe",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "into-the-labyrinth-bierce",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "unsouled-wight",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "the-pariah-ryan": [
+    {
+      "recSlug": "malice-gwynne",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "of-blood-and-fire-cahill",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-warded-man-brett",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "a-little-hatred-abercrombie": [
+    {
+      "recSlug": "the-alloy-of-law-sanderson",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "promise-of-blood-mcclellan",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "daughter-of-the-empire-wurts",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "we-are-legion-we-are-bob-taylor": [
+    {
+      "recSlug": "leviathan-wakes-corey",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "children-of-time-tchaikovsky",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "on-lavender-tides-riddle": [
+    {
+      "recSlug": "furies-of-calderon-butcher",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "dissonance-gonnella",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "the-ninth-rain-williams": [
+    {
+      "recSlug": "eleventh-cycle-ardalan",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "black-sun-roanhorse",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "blood-over-bright-haven-wang": [
+    {
+      "recSlug": "babel-kuang",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-will-of-the-many-islington",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-final-empire-sanderson",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "jade-city-lee": [
+    {
+      "recSlug": "the-lies-of-locke-lamora-lynch",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-sword-of-kaigen-wang",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-magicians-grossman",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-wandering-inn-aba": [
+    {
+      "recSlug": "mother-of-learning-arc-1-kurmaic",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "legends-lattes-baldree",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "assassin-s-apprentice-hobb",
+      "rank": 3,
       "description": ""
     }
   ]

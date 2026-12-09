@@ -8,7 +8,7 @@ series: "Viridian Gate Online"
 seriesNumber: 1
 pages: 306
 wordCount: 70000
-yearPublished: 2042
+yearPublished: 2016
 publisher: "CreateSpace"
 goodreads: "https://www.goodreads.com/book/show/33844368-cataclysm"
 avgGoodreadsRating: "8.22"

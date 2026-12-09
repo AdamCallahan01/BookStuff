@@ -8,7 +8,7 @@ series: "Viridian Gate Online"
 seriesNumber: 2
 pages: 358
 wordCount: 70000
-yearPublished: 2042
+yearPublished: 2017
 publisher: "CreateSpace Independent Publishing Platform"
 goodreads: "https://www.goodreads.com/book/show/39279287-crimson-alliance"
 avgGoodreadsRating: "8.4"

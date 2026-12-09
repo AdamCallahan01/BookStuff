@@ -9,7 +9,7 @@ seriesNumber: 1
 pages: 582
 wordCount: 170000
 yearPublished: 2019
-publisher: "Bryce O'Connor \\u0026 Luke Chmilenko"
+publisher: "Wraithmarked Creative, LLC"
 goodreads: "https://www.goodreads.com/book/show/44674365-a-mark-of-kings"
 avgGoodreadsRating: "8.44"
 numGoodreadsRatings: "5054"
