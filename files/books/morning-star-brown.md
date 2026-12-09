@@ -17,17 +17,17 @@ genre: "Science Fiction"
 subgenre: "Space Opera"
 isbn: "9780345539854"
 bookOwned: true
-hasSummary: false
+hasSummary: true
 summarySlug: "morning-star-brown-summary"
 summarySlugLink: "[[morning-star-brown-summary]]"
 hasScore: true
-latestScore: 0
+latestScore: 8
 readCount: 1
-averageScore: 0
-allScores: [0]
+averageScore: 8
+allScores: [8]
 readSlugs: ["morning-star-brown-1"]
 readSlugsLinks: ["[[morning-star-brown-1]]"]
-currentRead: true
+currentRead: false
 coverSlug: "morning-star-brown-cover"
 ---
 

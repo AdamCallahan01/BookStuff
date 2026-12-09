@@ -8,7 +8,7 @@ series: "Viridian Gate Online"
 seriesNumber: 3
 pages: 274
 wordCount: 70000
-yearPublished: 2042
+yearPublished: 2017
 publisher: "CreateSpace Independent Publishing Platform"
 goodreads: "https://www.goodreads.com/book/show/39279599-the-jade-lord"
 avgGoodreadsRating: "8.4"

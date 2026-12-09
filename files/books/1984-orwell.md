@@ -16,7 +16,7 @@ numGoodreadsRatings: "5598479"
 genre: "Science Fiction"
 subgenre: "Dystopian"
 isbn: "9780452284234"
-bookOwned: false
+bookOwned: true
 hasSummary: false
 summarySlug: "1984-orwell-summary"
 summarySlugLink: "[[1984-orwell-summary]]"

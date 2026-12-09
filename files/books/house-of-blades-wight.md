@@ -16,7 +16,7 @@ numGoodreadsRatings: "18451"
 genre: "Fantasy"
 subgenre: "Progression"
 isbn: "9780989671705"
-bookOwned: false
+bookOwned: true
 hasSummary: false
 summarySlug: "house-of-blades-wight-summary"
 summarySlugLink: "[[house-of-blades-wight-summary]]"

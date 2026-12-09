@@ -8,7 +8,7 @@ series: "Ready Player One"
 seriesNumber: 1
 pages: 374
 wordCount: 136000
-yearPublished: 2044
+yearPublished: 2011
 publisher: "Crown Publishers"
 goodreads: "https://www.goodreads.com/book/show/9969571-ready-player-one?ref=nav_sb_ss_1_16"
 avgGoodreadsRating: "8.44"

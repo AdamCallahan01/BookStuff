@@ -3022,5 +3022,86 @@ export default [
     "answer": "Drevlin",
     "difficulty": "Hard",
     "random": true
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Morning Star",
+    "question": "What is the name of Kavax's fox?",
+    "answer": "Sophocles",
+    "difficulty": "Medium",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Morning Star",
+    "question": "What is the name for the Jackal's elite fighting group?",
+    "answer": "Bonerider",
+    "difficulty": "Easy",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Morning Star",
+    "question": "What is Sefi's nickname?",
+    "answer": "Sefi the Quiet",
+    "difficulty": "Hard",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Morning Star",
+    "question": "What are the female Obsidian warriors called?",
+    "answer": "Valkyries",
+    "difficulty": "Medium",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Morning Star",
+    "question": "What is the nickname for the thirteenth legion?",
+    "answer": "Dragoons",
+    "difficulty": "Hard",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Morning Star",
+    "question": "Who is Darrow's old Pink servant who became a leader in the rising?",
+    "answer": "Theodora",
+    "difficulty": "Hard",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Morning Star",
+    "question": "Who is Quicksilver's spouse?",
+    "answer": "Matteo",
+    "difficulty": "Medium",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Morning Star",
+    "question": "What fleet was Roque in charge of?",
+    "answer": "Sword Armada",
+    "difficulty": "Easy",
+    "random": false
+  },
+  {
+    "series": "Red Rising Saga",
+    "author": "Pierce Brown",
+    "title": "Morning Star",
+    "question": "What is the Colossus renamed?",
+    "answer": "Morning Star",
+    "difficulty": "Easy",
+    "random": false
   }
 ];
