@@ -2934,16 +2934,16 @@ export default [
     "random": false
   },
   {
-    "series": "Dragon Wing",
+    "series": "The Death Gate Cycle",
     "author": "Margaret Weis, Tracy Hickman",
-    "title": "The Death Gate Cycle",
+    "title": "Dragon Wing",
     "question": "What do people call the dwarves?",
     "answer": "Gegs",
     "difficulty": "Easy",
     "random": true
   },
   {
-    "series": "#REF!",
+    "series": "The Death Gate Cycle",
     "author": "Margaret Weis, Tracy Hickman",
     "title": "Dragon Wing",
     "question": "What is the massive machine in the Low Realm?",
@@ -3102,6 +3102,60 @@ export default [
     "question": "What is the Colossus renamed?",
     "answer": "Morning Star",
     "difficulty": "Easy",
+    "random": false
+  },
+  {
+    "series": "12 Miles Below",
+    "author": "Mark Arrows",
+    "title": "The Frozen Realm",
+    "question": "What is the name of Keith's father?",
+    "answer": "Tenisent",
+    "difficulty": "Hard",
+    "random": false
+  },
+  {
+    "series": "12 Miles Below",
+    "author": "Mark Arrows",
+    "title": "The Frozen Realm",
+    "question": "What is the name of the armor worn by Cathida?",
+    "answer": "Journey",
+    "difficulty": "Easy",
+    "random": false
+  },
+  {
+    "series": "12 Miles Below",
+    "author": "Mark Arrows",
+    "title": "The Frozen Realm",
+    "question": "What are the machine champions called?",
+    "answer": "Feather",
+    "difficulty": "Easy",
+    "random": false
+  },
+  {
+    "series": "12 Miles Below",
+    "author": "Mark Arrows",
+    "title": "The Frozen Realm",
+    "question": "Who do Kidra and Keith have a competition with?",
+    "answer": "Ankah Shadowsong",
+    "difficulty": "Medium",
+    "random": false
+  },
+  {
+    "series": "12 Miles Below",
+    "author": "Mark Arrows",
+    "title": "The Frozen Realm",
+    "question": "Who is the Clan Lord?",
+    "answer": "Atrius",
+    "difficulty": "Medium",
+    "random": false
+  },
+  {
+    "series": "12 Miles Below",
+    "author": "Mark Arrows",
+    "title": "The Frozen Realm",
+    "question": "What religion is Keith's father?",
+    "answer": "Exodite",
+    "difficulty": "Hard",
     "random": false
   }
 ];

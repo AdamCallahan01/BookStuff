@@ -67,13 +67,33 @@
       "description": ""
     },
     {
+      "recSlug": "shadeslinger-kirrin",
+      "rank": 1,
+      "description": ""
+    },
+    {
       "recSlug": "kings-of-the-wyld-eames",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-crown-conspiracy-sullivan",
       "rank": 2,
       "description": ""
     },
     {
       "recSlug": "unsouled-wight",
       "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "the-umbral-storm-hutson",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "ender-s-game-card",
+      "rank": 4,
       "description": ""
     }
   ],
@@ -1490,6 +1510,265 @@
     {
       "recSlug": "assassin-s-apprentice-hobb",
       "rank": 3,
+      "description": ""
+    }
+  ],
+  "sufficiently-advanced-magic-rowe": [
+    {
+      "recSlug": "mark-of-the-fool-clarke",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "mother-of-learning-arc-1-kurmaic",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "a-wizard-of-earthsea-guin",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-way-of-kings-sanderson": [
+    {
+      "recSlug": "of-blood-and-fire-cahill",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "kings-of-paradise-nell",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-way-of-renegades-wall",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-umbral-storm-hutson": [
+    {
+      "recSlug": "the-path-of-ascension-mantis",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-rage-of-dragons-winter",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "unsouled-wight",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "legends-lattes-baldree": [
+    {
+      "recSlug": "the-wandering-inn-aba",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "guards-guards-pratchett",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "mark-of-the-fool-clarke",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "eleventh-cycle-ardalan": [
+    {
+      "recSlug": "kings-of-paradise-nell",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "promise-of-blood-mcclellan",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "best-served-cold-abercrombie",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-captain-wight": [
+    {
+      "recSlug": "sufficiently-advanced-magic-rowe",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "ready-player-one-cline",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "all-the-skills-rae": [
+    {
+      "recSlug": "life-reset-kuznits",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-path-of-ascension-mantis",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "ritualist-krout",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-silverblood-promise-logan": [
+    {
+      "recSlug": "the-thief-turner",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-lies-of-locke-lamora-lynch",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-thousand-deaths-of-ardor-benn-whitesides",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "mark-of-the-thief-nielsen": [
+    {
+      "recSlug": "the-thief-turner",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "artemis-fowl-colfer",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "the-winter-king-cornwell": [
+    {
+      "recSlug": "the-blade-itself-abercrombie",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "prince-of-thorns-lawrence",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "dissonance-gonnella": [
+    {
+      "recSlug": "he-who-fights-with-monsters-shirtaloon",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-path-of-ascension-mantis",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "shadeslinger-kirrin",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "of-blood-and-fire-cahill": [
+    {
+      "recSlug": "the-crown-conspiracy-sullivan",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "blood-song-ryan",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-white-tower-wisehart",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "eragon-paolini",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "assassin-s-apprentice-hobb": [
+    {
+      "recSlug": "the-blade-itself-abercrombie",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-name-of-the-wind-rothfuss",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "a-wizard-s-guide-to-defensive-baking-kingfisher": [
+    {
+      "recSlug": "legends-lattes-baldree",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "arcane-bronny",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "the-forgetting-moon-durfee": [
+    {
+      "recSlug": "kings-of-paradise-nell",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-blade-itself-abercrombie",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "of-blood-and-fire-cahill",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "piranesi-clarke": [
+    {
+      "recSlug": "stardust-gaiman",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "sabriel-nix",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "ariadne-saint": [
+    {
+      "recSlug": "the-song-of-achilles-miller",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-lightning-thief-riordan",
+      "rank": 2,
       "description": ""
     }
   ]

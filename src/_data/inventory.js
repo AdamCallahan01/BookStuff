@@ -8482,9 +8482,9 @@ export default [
     "yearReleased": 2023
   },
   {
-    "slug": "dragon-wing-weis",
+    "slug": "dragon-wing-hickman",
     "title": "Dragon Wing",
-    "author": "Margaret Weis",
+    "author": "Margaret Weis, Tracy Hickman",
     "series": "The Death Gate Cycle",
     "seriesNumber": "1",
     "format": "Audiobook",
@@ -19546,5 +19546,2330 @@ export default [
     "format": "E-Book",
     "pages": 489,
     "yearReleased": 2023
+  },
+  {
+    "slug": "assassin-born-rieke",
+    "title": "Assassin Born",
+    "author": "C.K. Rieke",
+    "series": "The Dragon Sands",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 298,
+    "yearReleased": 2018
+  },
+  {
+    "slug": "the-two-week-curse-chatfield",
+    "title": "The Two Week Curse",
+    "author": "Michael Chatfield",
+    "series": "Ten Realms",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 393,
+    "yearReleased": 2018
+  },
+  {
+    "slug": "along-the-razor-s-edge-hayes",
+    "title": "Along the Razor's Edge",
+    "author": "Rob J. Hayes",
+    "series": "The War Eternal",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 386,
+    "yearReleased": 2020
+  },
+  {
+    "slug": "the-lessons-never-learned-hayes",
+    "title": "The Lessons Never Learned",
+    "author": "Rob J. Hayes",
+    "series": "The War Eternal",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 383,
+    "yearReleased": 2020
+  },
+  {
+    "slug": "mystics-on-the-mountain-rieke",
+    "title": "Mystics on the Mountain",
+    "author": "C.K. Rieke",
+    "series": "Riders of Dark Dragons",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 312,
+    "yearReleased": 2020
+  },
+  {
+    "slug": "beyond-these-walls-robertson",
+    "title": "Beyond These Walls",
+    "author": "Michael Robertson",
+    "series": "Beyond These Walls",
+    "seriesNumber": "1-6",
+    "format": "E-Book",
+    "pages": 1499,
+    "yearReleased": 2020
+  },
+  {
+    "slug": "kings-and-daemons-lee",
+    "title": "Kings and Daemons",
+    "author": "Marcus Lee",
+    "series": "The Gifted and the Cursed",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 419,
+    "yearReleased": 2020
+  },
+  {
+    "slug": "hunter-conway",
+    "title": "Hunter",
+    "author": "Nicole Conway",
+    "series": "The Dragonrider Heritage",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 368,
+    "yearReleased": 2020
+  },
+  {
+    "slug": "the-mountain-of-souls-lee",
+    "title": "The Mountain of Souls",
+    "author": "Marcus Lee",
+    "series": "The Chosen",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 450,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "the-last-hope-lee",
+    "title": "The Last Hope",
+    "author": "Marcus Lee",
+    "series": "The Chosen",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 444,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "the-scarred-rieke",
+    "title": "The Scarred",
+    "author": "C.K. Rieke",
+    "series": "Song of the Ellydian",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 308,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "the-borealis-queen-guard",
+    "title": "The Borealis Queen",
+    "author": "Henry Guard",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 393,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "of-stars-dragons-white",
+    "title": "Of Stars & Dragons",
+    "author": "D.A. White",
+    "series": "The Astrala Saga",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 506,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "restarting-the-apocalypse-chatfield",
+    "title": "Restarting the Apocalypse",
+    "author": "Michael Chatfield",
+    "series": "Restarting the Apocalypse",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 487,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-sinuous-bargain-of-a-cowardly-prince-shi",
+    "title": "The Sinuous Bargain of a Cowardly Prince",
+    "author": "Kayliani Shi",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 486,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "zephyr-s-flight-strong",
+    "title": "Zephyr's Flight",
+    "author": "Ray Strong",
+    "series": "The Dragons' War",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 409,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "bloody-sands-givler",
+    "title": "Bloody Sands",
+    "author": "Andrew Givler",
+    "series": "Ironbound",
+    "seriesNumber": "3",
+    "format": "E-Book",
+    "pages": 600,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "born-of-broken-chains-larson",
+    "title": "Born of Broken Chains",
+    "author": "Sam Larson",
+    "series": "The Gifted Era Wars",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 367,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "path-of-steel-valerios",
+    "title": "Path of Steel",
+    "author": "Valerios",
+    "series": "Path of Steel",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 696,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "the-spy-and-the-vampire-mysteries-hambly",
+    "title": "The Spy and the Vampire Mysteries",
+    "author": "Barbara Hambly",
+    "series": "James Asher",
+    "seriesNumber": "3-8",
+    "format": "E-Book",
+    "pages": 1903,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "the-child-thief-brom",
+    "title": "The Child Thief",
+    "author": "Brom",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 483,
+    "yearReleased": 2009
+  },
+  {
+    "slug": "krampus-the-yule-lord-brom",
+    "title": "Krampus: The Yule Lord",
+    "author": "Brom",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 357,
+    "yearReleased": 2012
+  },
+  {
+    "slug": "lost-gods-brom",
+    "title": "Lost Gods",
+    "author": "Brom",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 496,
+    "yearReleased": 2016
+  },
+  {
+    "slug": "slewfoot-a-tale-of-bewitchery-brom",
+    "title": "Slewfoot: A Tale of Bewitchery",
+    "author": "Brom",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 305,
+    "yearReleased": 2021
+  },
+  {
+    "slug": "the-ten-thousand-doors-of-january-harrow",
+    "title": "The Ten Thousand Doors of January",
+    "author": "Alix E. Harrow",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 374,
+    "yearReleased": 2019
+  },
+  {
+    "slug": "trial-by-fire-fisher",
+    "title": "Trial by Fire",
+    "author": "Jada Fisher",
+    "series": "The Dragon Guard",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 200,
+    "yearReleased": 2021
+  },
+  {
+    "slug": "starling-house-harrow",
+    "title": "Starling House",
+    "author": "Alix E. Harrow",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 308,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "the-return-of-the-knights-kontaxis",
+    "title": "The Return of the Knights",
+    "author": "Gregory Kontaxis",
+    "series": "The Dance of Light",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 408,
+    "yearReleased": 2021
+  },
+  {
+    "slug": "don-t-let-the-forest-in-drews",
+    "title": "Don't Let the Forest In",
+    "author": "C.G. Drews",
+    "series": "Don't Let the Forest In",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 336,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "the-pale-blade-hutson",
+    "title": "The Pale Blade",
+    "author": "Alec Hutson",
+    "series": "Empire of Flame & Fang",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 452,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "red-city-lu",
+    "title": "Red City",
+    "author": "Marie Lu",
+    "series": "The New Alchemists",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 420,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "wing-weaver-beswick",
+    "title": "Wing Weaver",
+    "author": "A.P. Beswick",
+    "series": "Aviara Academy",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 698,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "the-years-of-apocalypse-phoenix",
+    "title": "The Years of Apocalypse",
+    "author": "Uranium Phoenix",
+    "series": "The Years of Apocalypse",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 788,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "the-vault-of-dead-gods-phoenix",
+    "title": "The Vault of Dead Gods",
+    "author": "Uranium Phoenix",
+    "series": "The Years of Apocalypse",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 1016,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "wizard-with-a-greatsword-crawford",
+    "title": "Wizard with a Greatsword",
+    "author": "Amelia Crawford",
+    "series": "Wizard with a Greatsword",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 610,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "before-the-blades-fall-rawlings",
+    "title": "Before The Blades Fall",
+    "author": "C.S. Rawlings",
+    "series": "The Oathbound Saga",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 770,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "aura-wielders-citadel-dalton",
+    "title": "Aura Wielders: Citadel",
+    "author": "B. Dalton",
+    "series": "Aura Wielders",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 428,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "summoned-a-hundred-years-too-late-mace",
+    "title": "Summoned A Hundred Years Too Late",
+    "author": "H.P. Mace",
+    "series": "Summoned A Hundred Years Too Late",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 498,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "the-feral-daoist-picus",
+    "title": "The Feral Daoist",
+    "author": "Warby Picus",
+    "series": "Sky Pride",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 420,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "the-gift-of-loot-golightly",
+    "title": "The Gift of Loot",
+    "author": "Jack Golightly",
+    "series": "The Gift of Loot",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 524,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "the-curse-of-the-mistwraith-wurts",
+    "title": "The Curse of the Mistwraith",
+    "author": "Janny Wurts",
+    "series": "Wars of Light and Shadow",
+    "seriesNumber": "1",
+    "format": "Book",
+    "type": "Paperback",
+    "pages": 830,
+    "yearReleased": 1993
+  },
+  {
+    "slug": "soul-music-pratchett",
+    "title": "Soul Music",
+    "author": "Terry Pratchett",
+    "series": "Discworld",
+    "seriesNumber": "16",
+    "format": "Book",
+    "type": "MMP",
+    "pages": 288,
+    "yearReleased": 1994
+  },
+  {
+    "slug": "twilight-s-kingdoms-asire",
+    "title": "Twilight's Kingdoms",
+    "author": "Nancy Asire",
+    "series": "Twilight's Kingdoms",
+    "seriesNumber": "1",
+    "format": "Book",
+    "type": "MMP",
+    "pages": 376,
+    "yearReleased": 1987
+  },
+  {
+    "slug": "the-dark-hand-of-magic-hambly",
+    "title": "The Dark Hand of Magic",
+    "author": "Barbara Hambly",
+    "series": "Sun Wolf and Starhawk",
+    "seriesNumber": "3",
+    "format": "Book",
+    "type": "MMP",
+    "pages": 423,
+    "yearReleased": 1990
+  },
+  {
+    "slug": "the-player-of-games-banks",
+    "title": "The Player of Games",
+    "author": "Iain M. Banks",
+    "series": "Culture",
+    "seriesNumber": "2",
+    "format": "Book",
+    "type": "Paperback",
+    "pages": 293,
+    "yearReleased": 1988
+  },
+  {
+    "slug": "consider-phlebas-banks",
+    "title": "Consider Phlebas",
+    "author": "Iain M. Banks",
+    "series": "Culture",
+    "seriesNumber": "1",
+    "format": "Book",
+    "type": "Paperback",
+    "pages": 467,
+    "yearReleased": 1987
+  },
+  {
+    "slug": "treason-s-harbor-o-brian",
+    "title": "Treason's Harbor",
+    "author": "Patrick O'Brian",
+    "series": "Aubrey & Maturin",
+    "seriesNumber": "9",
+    "format": "Book",
+    "type": "Paperback",
+    "pages": 359,
+    "yearReleased": 1983
+  },
+  {
+    "slug": "the-golem-s-eye-stroud",
+    "title": "The Golem's Eye",
+    "author": "Jonathan Stroud",
+    "series": "Bartimaeus",
+    "seriesNumber": "2",
+    "format": "Book",
+    "type": "Paperback",
+    "pages": 562,
+    "yearReleased": 2004
+  },
+  {
+    "slug": "ptolemy-s-gate-stroud",
+    "title": "Ptolemy's Gate",
+    "author": "Jonathan Stroud",
+    "series": "Bartimaeus",
+    "seriesNumber": "2",
+    "format": "Book",
+    "type": "Paperback",
+    "pages": 512,
+    "yearReleased": 2005
+  },
+  {
+    "slug": "matched-condie",
+    "title": "Matched",
+    "author": "Ally Condie",
+    "series": "Matched",
+    "seriesNumber": "1",
+    "format": "Book",
+    "type": "Paperback",
+    "pages": 369,
+    "yearReleased": 2010
+  },
+  {
+    "slug": "dragon-rider-funke",
+    "title": "Dragon Rider",
+    "author": "Cornelia Funke",
+    "series": "Dragon Rider",
+    "seriesNumber": "1",
+    "format": "Book",
+    "type": "Paperback",
+    "pages": 527,
+    "yearReleased": 1997
+  },
+  {
+    "slug": "seed-ahlborn",
+    "title": "Seed",
+    "author": "Ania Ahlborn",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 246,
+    "yearReleased": 2011
+  },
+  {
+    "slug": "islands-in-the-mist-hofer",
+    "title": "Islands in the Mist",
+    "author": "J.M. Hofer",
+    "series": "Islands in the Mist",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 399,
+    "yearReleased": 2014
+  },
+  {
+    "slug": "aching-god-shel",
+    "title": "Aching God",
+    "author": "Mike Shel",
+    "series": "Iconoclasts",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 414,
+    "yearReleased": 2018
+  },
+  {
+    "slug": "sin-eater-shel",
+    "title": "Sin Eater",
+    "author": "Mike Shel",
+    "series": "Iconoclasts",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 574,
+    "yearReleased": 2019
+  },
+  {
+    "slug": "idols-fall-shel",
+    "title": "Idols Fall",
+    "author": "Mike Shel",
+    "series": "Iconoclasts",
+    "seriesNumber": "3",
+    "format": "E-Book",
+    "pages": 686,
+    "yearReleased": 2021
+  },
+  {
+    "slug": "smoke-and-stone-fletcher",
+    "title": "Smoke and Stone",
+    "author": "Michael R. Fletcher",
+    "series": "City of Sacrifice",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 335,
+    "yearReleased": 2019
+  },
+  {
+    "slug": "this-thing-between-us-moreno",
+    "title": "This Thing Between Us",
+    "author": "Gus Moreno",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 272,
+    "yearReleased": 2021
+  },
+  {
+    "slug": "hellmouth-kristian",
+    "title": "Hellmouth",
+    "author": "Giles Kristian",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 52,
+    "yearReleased": 2021
+  },
+  {
+    "slug": "his-black-tongue-luthi",
+    "title": "His Black Tongue",
+    "author": "Mitchell Lüthi",
+    "series": "In the Name of the Worm",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 179,
+    "yearReleased": 2021
+  },
+  {
+    "slug": "the-traitors-we-are-roberti",
+    "title": "The Traitors We Are",
+    "author": "Michael Roberti",
+    "series": "Crown and Tide",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 371,
+    "yearReleased": 2022
+  },
+  {
+    "slug": "the-haar-sodergren",
+    "title": "The Haar",
+    "author": "David Sodergren",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 206,
+    "yearReleased": 2022
+  },
+  {
+    "slug": "red-rabbit-grecian",
+    "title": "Red Rabbit",
+    "author": "Alex Grecian",
+    "series": "Sadie Grace",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 455,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "pilgrim-a-medieval-horror-luthi",
+    "title": "Pilgrim: A Medieval Horror",
+    "author": "Mitchell Lüthi",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 708,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "the-blood-stones-tecken",
+    "title": "The Blood Stones",
+    "author": "Tori Tecken",
+    "series": "Legends of the Bruhai",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 482,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "mean-spirited-roberts",
+    "title": "Mean Spirited",
+    "author": "Nick Roberts",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 325,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "mushroom-blues-gibson",
+    "title": "Mushroom Blues",
+    "author": "Adrian M. Gibson",
+    "series": "The Hofmann Report",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 410,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "by-blood-by-salt-odom",
+    "title": "By Blood, by Salt",
+    "author": "J.L. Odom",
+    "series": "Land of Exile",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 374,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "the-starving-saints-starling",
+    "title": "The Starving Saints",
+    "author": "Caitlin Starling",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 352,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "house-of-the-beast-wong",
+    "title": "House of the Beast",
+    "author": "Michelle Wong",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 464,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "scarred-english",
+    "title": "Scarred",
+    "author": "Miles English",
+    "series": "Bog Standard Isekai",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 578,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "the-whisper-that-replaced-god-wolff",
+    "title": "The Whisper that Replaced God",
+    "author": "Timothy Wolff",
+    "series": "A Silent Duology",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 80,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "defender-crane",
+    "title": "Defender",
+    "author": "Robert J. Crane",
+    "series": "Sanctuary",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 269,
+    "yearReleased": 2011
+  },
+  {
+    "slug": "the-realms-omnibus-carney",
+    "title": "The Realms Omnibus",
+    "author": "C.M. Carney",
+    "series": "The Realms",
+    "seriesNumber": "1-3",
+    "format": "E-Book",
+    "pages": 691,
+    "yearReleased": 2018
+  },
+  {
+    "slug": "legionnaire-cole",
+    "title": "Legionnaire",
+    "author": "Jason Anspach, Nick Cole",
+    "series": "Galaxy's Edge",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 308,
+    "yearReleased": 2017
+  },
+  {
+    "slug": "stiger-s-tigers-edelheit",
+    "title": "Stiger's Tigers",
+    "author": "Marc Alan Edelheit",
+    "series": "Chronicles of an Imperial Legionary Officer,",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 315,
+    "yearReleased": 2015
+  },
+  {
+    "slug": "vainqueur-the-dragon-durand",
+    "title": "Vainqueur the Dragon",
+    "author": "Maxime J. Durand",
+    "series": "Vainqueur the Dragon",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 515,
+    "yearReleased": 2019
+  },
+  {
+    "slug": "the-second-death-of-locke-bovalino",
+    "title": "The Second Death of Locke",
+    "author": "V.L. Bovalino, Tori Bovalino",
+    "series": "The Hand and the Heart",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 481,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "born-in-fury-winter",
+    "title": "Born In Fury",
+    "author": "Mosha Winter",
+    "series": "The Tapestry of the Tarnished",
+    "seriesNumber": "0.75",
+    "format": "E-Book",
+    "pages": 385,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "platinum-tinted-darkness-wolff",
+    "title": "Platinum Tinted Darkness",
+    "author": "Timothy Wolff",
+    "series": "The Legacy of Boulom",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 412,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "against-all-odds-haskell",
+    "title": "Against All Odds",
+    "author": "Jeffery H. Haskell",
+    "series": "Grimm's War",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 448,
+    "yearReleased": 2022
+  },
+  {
+    "slug": "grog-krpoun",
+    "title": "Grog",
+    "author": "R.W. Krpoun",
+    "series": "The Ebon Blades",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 263,
+    "yearReleased": 2020
+  },
+  {
+    "slug": "the-mayor-of-noobtown-rimmel",
+    "title": "The Mayor of Noobtown",
+    "author": "Ryan Rimmel",
+    "series": "Noobtown",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 291,
+    "yearReleased": 2019
+  },
+  {
+    "slug": "the-village-of-noobtown-rimmel",
+    "title": "The Village of Noobtown",
+    "author": "Ryan Rimmel",
+    "series": "Noobtown",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "yearReleased": 2019
+  },
+  {
+    "slug": "a-parade-of-horribles-dinniman",
+    "title": "A Parade of Horribles",
+    "author": "Matt Dinniman",
+    "series": "Dungeon Crawler Carl",
+    "seriesNumber": "8",
+    "format": "E-Book",
+    "pages": 704,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "evaluation-botz",
+    "title": "Evaluation",
+    "author": "Brad Botz",
+    "series": "Earth Reformation",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 416,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "discount-dan-hunter",
+    "title": "Discount Dan",
+    "author": "James A. Hunter",
+    "series": "Discount Dan's Backroom Bargains",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 512,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-wandering-inn-pirateaba",
+    "title": "The Wandering Inn",
+    "author": "Pirateaba",
+    "series": "The Wandering Inn",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 640,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "no-killing-goblins-pirateaba",
+    "title": "No Killing Goblins",
+    "author": "Pirateaba",
+    "series": "The Wandering Inn",
+    "seriesNumber": "1.5",
+    "format": "E-Book",
+    "pages": 957,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "fae-and-fare-pirateaba",
+    "title": "Fae and Fare",
+    "author": "Pirateaba",
+    "series": "The Wandering Inn",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 1718,
+    "yearReleased": 2019
+  },
+  {
+    "slug": "immortal-games-pirateaba",
+    "title": "Immortal Games",
+    "author": "Pirateaba",
+    "series": "The Wandering Inn",
+    "seriesNumber": "2.5",
+    "format": "E-Book",
+    "pages": 966,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "house-of-blades-dalzelle",
+    "title": "House of Blades",
+    "author": "Joshua Dalzelle",
+    "series": "Gates of Babylon",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 496,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "song-of-kali-simmons",
+    "title": "Song of Kali",
+    "author": "Dan Simmons",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 311,
+    "yearReleased": 1985
+  },
+  {
+    "slug": "the-metamorphosis-kafka",
+    "title": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 201,
+    "yearReleased": 1915
+  },
+  {
+    "slug": "a-clockwork-orange-burgess",
+    "title": "A Clockwork Orange",
+    "author": "Anthony Burgess",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 240,
+    "yearReleased": 1962
+  },
+  {
+    "slug": "veiled-dagger-kiln",
+    "title": "Veiled Dagger",
+    "author": "Jon Kiln",
+    "series": "Veiled Dagger",
+    "seriesNumber": "1-3",
+    "format": "E-Book",
+    "pages": 646,
+    "yearReleased": 2017
+  },
+  {
+    "slug": "fyodor-dostoyevsky-the-complete-novels-dostoevsky",
+    "title": "Fyodor Dostoyevsky: The Complete Novels",
+    "author": "Fyodor Dostoevsky",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 6534,
+    "yearReleased": 2015
+  },
+  {
+    "slug": "hell-bent-bardugo",
+    "title": "Hell Bent",
+    "author": "Leigh Bardugo",
+    "series": "Ninth House Trilogy",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 481,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "leo-tolstoy-the-complete-novels-and-novellas-tolstoy",
+    "title": "Leo Tolstoy: The Complete Novels and Novellas",
+    "author": "Leo Tolstoy",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 5101,
+    "yearReleased": 2020
+  },
+  {
+    "slug": "the-first-wizard-kohanek",
+    "title": "The First Wizard",
+    "author": "Jeffrey L. Kohanek",
+    "series": "Dawn of Wizards",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 500,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "the-way-of-renegades-wall",
+    "title": "The Way of Renegades",
+    "author": "Steve D. Wall",
+    "series": "The Bards and Dragons Saga",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 468,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "the-sound-of-change-wall",
+    "title": "The Sound of Change",
+    "author": "Steve D. Wall",
+    "series": "The Bards and Dragons Saga",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 674,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "brave-new-world-huxley",
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "series": "Brave New World",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 288,
+    "yearReleased": 1932
+  },
+  {
+    "slug": "the-trial-kafka",
+    "title": "The Trial",
+    "author": "Franz Kafka",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 255,
+    "yearReleased": 1925
+  },
+  {
+    "slug": "vengeance-has-no-sound-jamison",
+    "title": "Vengeance Has No Sound",
+    "author": "Barakah Jamison",
+    "series": "The Silent Retribution",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 434,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "pile-of-bones-sullivan",
+    "title": "Pile of Bones",
+    "author": "Michael J. Sullivan",
+    "series": "The Legends of the First Empire",
+    "seriesNumber": "0.5",
+    "format": "E-Book",
+    "pages": 36,
+    "yearReleased": 2019
+  },
+  {
+    "slug": "the-knight-and-the-moth-gillig",
+    "title": "The Knight and the Moth",
+    "author": "Rachel Gillig",
+    "series": "The Stonewater Kingdom",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 400,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-castle-kafka",
+    "title": "The Castle",
+    "author": "Franz Kafka",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 328,
+    "yearReleased": 1926
+  },
+  {
+    "slug": "monarch-extra26",
+    "title": "Monarch",
+    "author": "Extra26",
+    "series": "Monarch",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 1027,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "critique-of-pure-reason-kant",
+    "title": "Critique of Pure Reason",
+    "author": "Immanuel Kant",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 785,
+    "yearReleased": 1781
+  },
+  {
+    "slug": "anna-karenina-tolstoy",
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 964,
+    "yearReleased": 1878
+  },
+  {
+    "slug": "grimm-s-fairy-stories-grimm",
+    "title": "Grimm's Fairy Stories",
+    "author": "Jacob Grimm",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 144,
+    "yearReleased": 1812
+  },
+  {
+    "slug": "moby-dick-or-the-whale-quirk",
+    "title": "Moby-Dick or, The Whale",
+    "author": "Herman Melville, Andrew Delbanco, Tom Quirk",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 720,
+    "yearReleased": 1851
+  },
+  {
+    "slug": "the-odyssey-homer",
+    "title": "The Odyssey",
+    "author": "Homer",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 541,
+    "yearReleased": 801
+  },
+  {
+    "slug": "the-picture-of-dorian-gray-wilde",
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 253,
+    "yearReleased": 1890
+  },
+  {
+    "slug": "the-hunchback-of-notre-dame-hugo",
+    "title": "The Hunchback of Notre-Dame",
+    "author": "Victor Hugo",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 510,
+    "yearReleased": 1996
+  },
+  {
+    "slug": "les-miserables-hugo",
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 1488,
+    "yearReleased": 1862
+  },
+  {
+    "slug": "the-house-of-the-seven-gables-hawthorne",
+    "title": "The House of the Seven Gables",
+    "author": "Nathaniel Hawthorne",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 225,
+    "yearReleased": 1851
+  },
+  {
+    "slug": "candide-voltaire",
+    "title": "Candide",
+    "author": "Voltaire",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 129,
+    "yearReleased": 1759
+  },
+  {
+    "slug": "the-iliad-homer",
+    "title": "The Iliad",
+    "author": "Homer",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 848,
+    "yearReleased": 751
+  },
+  {
+    "slug": "the-adventures-of-sherlock-holmes-doyle",
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "series": "Sherlock Holmes",
+    "seriesNumber": "3",
+    "format": "E-Book",
+    "pages": 389,
+    "yearReleased": 1892
+  },
+  {
+    "slug": "frankenstein-shelley",
+    "title": "Frankenstein",
+    "author": "Mary Wollstonecraft Shelley",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 260,
+    "yearReleased": 1818
+  },
+  {
+    "slug": "the-lost-world-doyle",
+    "title": "The Lost World",
+    "author": "Arthur Conan Doyle",
+    "series": "Professor Challenger",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 272,
+    "yearReleased": 1912
+  },
+  {
+    "slug": "crime-and-punishment-dostoevsky",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 671,
+    "yearReleased": 1866
+  },
+  {
+    "slug": "the-arabian-nights-anonymous",
+    "title": "The Arabian Nights",
+    "author": "Anonymous",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 1049,
+    "yearReleased": 1932
+  },
+  {
+    "slug": "rise-of-the-undead-empress-marlowe",
+    "title": "Rise of the Undead Empress",
+    "author": "Lilith Marlowe",
+    "series": "Rise of the Undead Empress",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 443,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "1984-orwell",
+    "title": "1984",
+    "author": "George Orwell",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 368,
+    "yearReleased": 1949
+  },
+  {
+    "slug": "aesop-s-fables-harris",
+    "title": "Aesop’s Fables",
+    "author": "Aesop, Laura Harris",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 352,
+    "yearReleased": 561
+  },
+  {
+    "slug": "the-count-of-monte-cristo-dumas",
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 1276,
+    "yearReleased": 1846
+  },
+  {
+    "slug": "war-and-peace-tolstoy",
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 1392,
+    "yearReleased": 1868
+  },
+  {
+    "slug": "black-coffee-a-mystery-play-in-three-acts-christie",
+    "title": "Black Coffee: A Mystery Play in Three Acts",
+    "author": "Agatha Christie",
+    "series": "Hercule Poirot",
+    "seriesNumber": "7",
+    "format": "E-Book",
+    "pages": 142,
+    "yearReleased": 1930
+  },
+  {
+    "slug": "and-then-there-were-none-christie",
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 264,
+    "yearReleased": 1939
+  },
+  {
+    "slug": "three-act-tragedy-christie",
+    "title": "Three Act Tragedy",
+    "author": "Agatha Christie",
+    "series": "Hercule Poirot",
+    "seriesNumber": "11",
+    "format": "E-Book",
+    "pages": 336,
+    "yearReleased": 1935
+  },
+  {
+    "slug": "murder-on-the-orient-express-christie",
+    "title": "Murder on the Orient Express",
+    "author": "Agatha Christie",
+    "series": "Hercule Poirot",
+    "seriesNumber": "10",
+    "format": "E-Book",
+    "pages": 347,
+    "yearReleased": 1934
+  },
+  {
+    "slug": "hercule-poirot-s-christmas-christie",
+    "title": "Hercule Poirot's Christmas",
+    "author": "Agatha Christie",
+    "series": "Hercule Poirot",
+    "seriesNumber": "20",
+    "format": "E-Book",
+    "pages": 335,
+    "yearReleased": 1938
+  },
+  {
+    "slug": "appointment-with-death-christie",
+    "title": "Appointment with Death",
+    "author": "Agatha Christie",
+    "series": "Hercule Poirot",
+    "seriesNumber": "19",
+    "format": "E-Book",
+    "pages": 303,
+    "yearReleased": 1938
+  },
+  {
+    "slug": "serpent-kemprecos",
+    "title": "Serpent",
+    "author": "Clive Cussler, Paul Kemprecos",
+    "series": "NUMA Files",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 480,
+    "yearReleased": 1999
+  },
+  {
+    "slug": "the-silent-patient-michaelides",
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 336,
+    "yearReleased": 2019
+  },
+  {
+    "slug": "tarzan-of-the-apes-burroughs",
+    "title": "Tarzan of the Apes",
+    "author": "Edgar Rice Burroughs",
+    "series": "Tarzan",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 323,
+    "yearReleased": 1912
+  },
+  {
+    "slug": "the-three-musketeers-dumas",
+    "title": "The Three Musketeers",
+    "author": "Alexandre Dumas",
+    "series": "Musketeers Trilogy",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 625,
+    "yearReleased": 1844
+  },
+  {
+    "slug": "ordeal-by-innocence-christie",
+    "title": "Ordeal by Innocence",
+    "author": "Agatha Christie",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 288,
+    "yearReleased": 1958
+  },
+  {
+    "slug": "death-on-the-nile-christie",
+    "title": "Death on the Nile",
+    "author": "Agatha Christie",
+    "series": "Hercule Poirot",
+    "seriesNumber": "18",
+    "format": "E-Book",
+    "pages": 352,
+    "yearReleased": 1937
+  },
+  {
+    "slug": "the-witness-for-the-dead-addison",
+    "title": "The Witness for the Dead",
+    "author": "Katherine Addison",
+    "series": "The Cemeteries of Amalo",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 240,
+    "yearReleased": 2021
+  },
+  {
+    "slug": "don-quixote-cervantes",
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 1023,
+    "yearReleased": 1605
+  },
+  {
+    "slug": "charles-dickens-the-complete-novels-dickens",
+    "title": "Charles Dickens: The Complete Novels",
+    "author": "Charles Dickens",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 2429,
+    "yearReleased": 1986
+  },
+  {
+    "slug": "species-seventeen-garrand",
+    "title": "Species Seventeen",
+    "author": "C.S. Garrand",
+    "series": "Humanity's Leap",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 382,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "polostan-stephenson",
+    "title": "Polostan",
+    "author": "Neal Stephenson",
+    "series": "Bomb Light",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 303,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "the-last-shadow-knight-webb",
+    "title": "The Last Shadow Knight",
+    "author": "Michael Webb",
+    "series": "Shadow Knights",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 540,
+    "yearReleased": 2021
+  },
+  {
+    "slug": "the-complete-stories-and-poems-poe",
+    "title": "The Complete Stories and Poems",
+    "author": "Edgar Allan Poe",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 821,
+    "yearReleased": 1849
+  },
+  {
+    "slug": "the-exorcist-blatty",
+    "title": "The Exorcist",
+    "author": "William Peter Blatty",
+    "series": "The Exorcist",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 385,
+    "yearReleased": 1971
+  },
+  {
+    "slug": "legion-blatty",
+    "title": "Legion",
+    "author": "William Peter Blatty",
+    "series": "The Exorcist",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 269,
+    "yearReleased": 1983
+  },
+  {
+    "slug": "npcs-hayes",
+    "title": "NPCs",
+    "author": "Drew Hayes",
+    "series": "Spells, Swords, & Stealth",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 289,
+    "yearReleased": 2014
+  },
+  {
+    "slug": "harry-potter-and-the-sorcerer-s-stone-rowling",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "series": "Harry Potter",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 309,
+    "yearReleased": 1997
+  },
+  {
+    "slug": "harry-potter-and-the-chamber-of-secrets-rowling",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J.K. Rowling",
+    "series": "Harry Potter",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 341,
+    "yearReleased": 1998
+  },
+  {
+    "slug": "harry-potter-and-the-prisoner-of-azkaban-rowling",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J.K. Rowling",
+    "series": "Harry Potter",
+    "seriesNumber": "3",
+    "format": "E-Book",
+    "pages": 547,
+    "yearReleased": 1999
+  },
+  {
+    "slug": "harry-potter-and-the-goblet-of-fire-rowling",
+    "title": "Harry Potter and the Goblet of Fire",
+    "author": "J.K. Rowling",
+    "series": "Harry Potter",
+    "seriesNumber": "4",
+    "format": "E-Book",
+    "pages": 752,
+    "yearReleased": 2000
+  },
+  {
+    "slug": "harry-potter-and-the-order-of-the-phoenix-rowling",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "author": "J.K. Rowling",
+    "series": "Harry Potter",
+    "seriesNumber": "5",
+    "format": "E-Book",
+    "pages": 896,
+    "yearReleased": 2003
+  },
+  {
+    "slug": "harry-potter-and-the-half-blood-prince-rowling",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "author": "J.K. Rowling",
+    "series": "Harry Potter",
+    "seriesNumber": "6",
+    "format": "E-Book",
+    "pages": 672,
+    "yearReleased": 2005
+  },
+  {
+    "slug": "harry-potter-and-the-deathly-hallows-rowling",
+    "title": "Harry Potter and the Deathly Hallows",
+    "author": "J.K. Rowling",
+    "series": "Harry Potter",
+    "seriesNumber": "7",
+    "format": "E-Book",
+    "pages": 784,
+    "yearReleased": 2007
+  },
+  {
+    "slug": "the-tales-of-beedle-the-bard-granger",
+    "title": "The Tales of Beedle the Bard",
+    "author": "J.K. Rowling, Hermione Granger",
+    "series": "Hogwarts Library",
+    "seriesNumber": "3",
+    "format": "E-Book",
+    "pages": 105,
+    "yearReleased": 2008
+  },
+  {
+    "slug": "the-frozen-realm-arrows",
+    "title": "The Frozen Realm",
+    "author": "Mark Arrows",
+    "series": "12 Miles Below",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 540,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "a-house-reborn-arrows",
+    "title": "A House Reborn",
+    "author": "Mark Arrows",
+    "series": "12 Miles Below",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 532,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "grand-design-arrows",
+    "title": "Grand Design",
+    "author": "Mark Arrows",
+    "series": "12 Miles Below",
+    "seriesNumber": "3",
+    "format": "E-Book",
+    "pages": 570,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "the-mite-forge-arrows",
+    "title": "The Mite Forge",
+    "author": "Mark Arrows",
+    "series": "12 Miles Below",
+    "seriesNumber": "4",
+    "format": "E-Book",
+    "pages": 566,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "titan-hoppers-hayes",
+    "title": "Titan Hoppers",
+    "author": "Rob J. Hayes",
+    "series": "Titan Hoppers",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 476,
+    "yearReleased": 2022
+  },
+  {
+    "slug": "fresh-beginnings-emes",
+    "title": "Fresh Beginnings",
+    "author": "EmEs",
+    "series": "Etherious: The System's Descent",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 430,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "the-city-that-would-eat-the-world-bierce",
+    "title": "The City that Would Eat the World",
+    "author": "John Bierce",
+    "series": "More Gods than Stars",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 451,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "power-s-price-emes",
+    "title": "Power's Price",
+    "author": "EmEs",
+    "series": "Etherious: The System's Descent",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 379,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "the-pilot-wight",
+    "title": "The Pilot",
+    "author": "Will Wight",
+    "series": "The Last Horizon",
+    "seriesNumber": "4",
+    "format": "E-Book",
+    "pages": 421,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-commander-wight",
+    "title": "The Commander",
+    "author": "Will Wight",
+    "series": "The Last Horizon",
+    "seriesNumber": "5",
+    "format": "E-Book",
+    "pages": 469,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "the-lost-cube-tucker",
+    "title": "The Lost Cube",
+    "author": "Phil Tucker",
+    "series": "The Immortal Great Souls",
+    "seriesNumber": "4",
+    "format": "E-Book",
+    "pages": 908,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-mirror-keys",
+    "title": "The Mirror",
+    "author": "Alex Keys",
+    "series": "Loop Bound",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 396,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-fractal-edge-keys",
+    "title": "The Fractal Edge",
+    "author": "Alex Keys",
+    "series": "Loop Bound",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 694,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "rise-of-the-reaper-swanson",
+    "title": "Rise of the Reaper",
+    "author": "W.D. Swanson",
+    "series": "The Eternal Assassin",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 446,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "the-legend-of-william-oh-macronomicon",
+    "title": "The Legend of William Oh",
+    "author": "Macronomicon",
+    "series": "The Legend of William Oh",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 300,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "void-sovereign-syed",
+    "title": "Void Sovereign",
+    "author": "Zaker Syed",
+    "series": "Void Sovereign",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 553,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "void-sovereign-2-syed",
+    "title": "Void Sovereign 2",
+    "author": "Zaker Syed",
+    "series": "Void Sovereign",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 483,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "legend-gemmell",
+    "title": "Legend",
+    "author": "David Gemmell",
+    "series": "The Drenai Saga",
+    "seriesNumber": "1",
+    "format": "Book",
+    "type": "MMP",
+    "pages": 362,
+    "yearReleased": 1994
+  },
+  {
+    "slug": "neuromancer-gibson",
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "series": "Sprawl",
+    "seriesNumber": "1",
+    "format": "Book",
+    "type": "Hardcover",
+    "pages": 268,
+    "yearReleased": 1984
+  },
+  {
+    "slug": "the-king-in-yellow-chambers",
+    "title": "The King in Yellow",
+    "author": "Robert W. Chambers",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "Book",
+    "type": "Hardcover",
+    "pages": 224,
+    "yearReleased": 1895
+  },
+  {
+    "slug": "boy-s-life-mccammon",
+    "title": "Boy's Life",
+    "author": "Robert McCammon",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 627,
+    "yearReleased": 1991
+  },
+  {
+    "slug": "tomorrow-the-killing-polansky",
+    "title": "Tomorrow, the Killing",
+    "author": "Daniel Polansky",
+    "series": "Low Town",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 359,
+    "yearReleased": 2012
+  },
+  {
+    "slug": "master-assassins-redick",
+    "title": "Master Assassins",
+    "author": "Robert V.S. Redick",
+    "series": "The Fire Sacraments",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 504,
+    "yearReleased": 2018
+  },
+  {
+    "slug": "sidewinders-redick",
+    "title": "Sidewinders",
+    "author": "Robert V.S. Redick",
+    "series": "The Fire Sacraments",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 672,
+    "yearReleased": 2021
+  },
+  {
+    "slug": "detonation-otto",
+    "title": "Detonation",
+    "author": "Erik A. Otto",
+    "series": "Detonation",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 632,
+    "yearReleased": 2018
+  },
+  {
+    "slug": "the-jade-scripture-north",
+    "title": "The Jade Scripture",
+    "author": "David North",
+    "series": "River of Fate",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 512,
+    "yearReleased": 2020
+  },
+  {
+    "slug": "kagen-the-damned-maberry",
+    "title": "Kagen the Damned",
+    "author": "Jonathan Maberry",
+    "series": "Kagen the Damned",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 560,
+    "yearReleased": 2022
+  },
+  {
+    "slug": "son-of-the-poison-rose-maberry",
+    "title": "Son of the Poison Rose",
+    "author": "Jonathan Maberry",
+    "series": "Kagen the Damned",
+    "seriesNumber": "2",
+    "format": "E-Book",
+    "pages": 704,
+    "yearReleased": 2023
+  },
+  {
+    "slug": "the-dragon-in-winter-maberry",
+    "title": "The Dragon in Winter",
+    "author": "Jonathan Maberry",
+    "series": "Kagen the Damned",
+    "seriesNumber": "3",
+    "format": "E-Book",
+    "pages": 592,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "when-among-crows-roth",
+    "title": "When Among Crows",
+    "author": "Veronica Roth",
+    "series": "Curse Bearer",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 166,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "blood-of-the-old-kings-hur",
+    "title": "Blood of the Old Kings",
+    "author": "Sung-Il Kim, Anton Hur",
+    "series": "The Bleeding Empire",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 368,
+    "yearReleased": 2016
+  },
+  {
+    "slug": "the-city-in-glass-vo",
+    "title": "The City in Glass",
+    "author": "Nghi Vo",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 216,
+    "yearReleased": 2024
+  },
+  {
+    "slug": "immortal-tan",
+    "title": "Immortal",
+    "author": "Sue Lynn Tan",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 464,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-raven-scholar-hodgson",
+    "title": "The Raven Scholar",
+    "author": "Antonia Hodgson",
+    "series": "Eternal Path Trilogy",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 667,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "anji-kills-a-king-leikam",
+    "title": "Anji Kills a King",
+    "author": "Evan Leikam",
+    "series": "The Rising Tide",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 353,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-incandescent-tesh",
+    "title": "The Incandescent",
+    "author": "Emily Tesh",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 416,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-witch-roads-elliott",
+    "title": "The Witch Roads",
+    "author": "Kate Elliott",
+    "series": "The Witch Roads",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 437,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-works-of-vermin-ennes",
+    "title": "The Works of Vermin",
+    "author": "Hiron Ennes",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 425,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-wolf-and-his-king-longman",
+    "title": "The Wolf and His King",
+    "author": "Finn Longman",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "format": "E-Book",
+    "pages": 346,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-soft-touch-polansky",
+    "title": "The Soft Touch",
+    "author": "Daniel Polansky",
+    "series": "Low Town",
+    "seriesNumber": "3.5",
+    "format": "E-Book",
+    "pages": 161,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "empire-of-exiles-evans",
+    "title": "Empire of Exiles",
+    "author": "Erin M. Evans",
+    "series": "Books of the Usurper",
+    "seriesNumber": "1",
+    "format": "Audiobook",
+    "pages": 378,
+    "yearReleased": 2022
+  },
+  {
+    "slug": "ironbound-givler",
+    "title": "Ironbound",
+    "author": "Andrew Givler",
+    "series": "Ironbound",
+    "seriesNumber": "1",
+    "format": "Audiobook",
+    "pages": 609,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "the-lost-war-anderson",
+    "title": "The Lost War",
+    "author": "Justin Lee Anderson",
+    "series": "Eidyn",
+    "seriesNumber": "1",
+    "format": "Audiobook",
+    "pages": 529,
+    "yearReleased": 2019
+  },
+  {
+    "slug": "the-book-of-fallen-leaves-tamaki",
+    "title": "The Book of Fallen Leaves",
+    "author": "A.S. Tamaki",
+    "series": "The Autumn Empire",
+    "seriesNumber": "1",
+    "format": "Audiobook",
+    "pages": 437,
+    "yearReleased": 2026
+  },
+  {
+    "slug": "the-emperor-s-wolves-sagara",
+    "title": "The Emperor's Wolves",
+    "author": "Michelle Sagara",
+    "series": "Wolves of Elantra",
+    "seriesNumber": "1",
+    "format": "Audiobook",
+    "pages": 496,
+    "yearReleased": 2020
+  },
+  {
+    "slug": "daughter-of-smoke-bone-taylor",
+    "title": "Daughter of Smoke & Bone",
+    "author": "Laini Taylor",
+    "series": "Daughter of Smoke & Bone",
+    "seriesNumber": "1",
+    "format": "E-Book",
+    "pages": 418,
+    "yearReleased": 2011
+  },
+  {
+    "slug": "the-time-of-the-dark-hambly",
+    "title": "The Time of the Dark",
+    "author": "Barbara Hambly",
+    "series": "Darwath",
+    "seriesNumber": "1",
+    "pages": 263,
+    "yearReleased": 1982
+  },
+  {
+    "slug": "dragon-fate-hallowell",
+    "title": "Dragon Fate",
+    "author": "J.D. Hallowell",
+    "series": "War of the Blades",
+    "seriesNumber": "1",
+    "pages": 384,
+    "yearReleased": 2011
+  },
+  {
+    "slug": "days-of-blood-starlight-taylor",
+    "title": "Days of Blood & Starlight",
+    "author": "Laini Taylor",
+    "series": "Daughter of Smoke & Bone",
+    "seriesNumber": "2",
+    "pages": 517,
+    "yearReleased": 2012
+  },
+  {
+    "slug": "dreams-of-gods-monsters-taylor",
+    "title": "Dreams of Gods & Monsters",
+    "author": "Laini Taylor",
+    "series": "Daughter of Smoke & Bone",
+    "seriesNumber": "3",
+    "pages": 613,
+    "yearReleased": 2014
+  },
+  {
+    "slug": "three-parts-dead-gladstone",
+    "title": "Three Parts Dead",
+    "author": "Max Gladstone",
+    "series": "Craft Sequence",
+    "seriesNumber": "1",
+    "pages": 336,
+    "yearReleased": 2012
+  },
+  {
+    "slug": "two-serpents-rise-gladstone",
+    "title": "Two Serpents Rise",
+    "author": "Max Gladstone",
+    "series": "Craft Sequence",
+    "seriesNumber": "2",
+    "pages": 347,
+    "yearReleased": 2013
+  },
+  {
+    "slug": "angelfall-ee",
+    "title": "Angelfall",
+    "author": "Susan Ee",
+    "series": "Penryn & the End of Days",
+    "seriesNumber": "1",
+    "pages": 288,
+    "yearReleased": 2011
+  },
+  {
+    "slug": "world-after-ee",
+    "title": "World After",
+    "author": "Susan Ee",
+    "series": "Penryn & the End of Days",
+    "seriesNumber": "2",
+    "pages": 320,
+    "yearReleased": 2013
+  },
+  {
+    "slug": "end-of-days-ee",
+    "title": "End of Days",
+    "author": "Susan Ee",
+    "series": "Penryn & the End of Days",
+    "seriesNumber": "3",
+    "pages": 345,
+    "yearReleased": 2015
+  },
+  {
+    "slug": "the-sword-of-truth-anderson",
+    "title": "The Sword of Truth",
+    "author": "Brian D. Anderson",
+    "series": "The Godling Chronicles",
+    "seriesNumber": "1",
+    "pages": 360,
+    "yearReleased": 2011
+  },
+  {
+    "slug": "of-gods-and-elves-anderson",
+    "title": "Of Gods and Elves",
+    "author": "Brian D. Anderson",
+    "series": "The Godling Chronicles",
+    "seriesNumber": "2",
+    "pages": 275,
+    "yearReleased": 2012
+  },
+  {
+    "slug": "the-shadow-of-gods-anderson",
+    "title": "The Shadow of Gods",
+    "author": "Brian D. Anderson",
+    "series": "The Godling Chronicles",
+    "seriesNumber": "3",
+    "pages": 304,
+    "yearReleased": 2013
+  },
+  {
+    "slug": "fatemarked-estes",
+    "title": "Fatemarked",
+    "author": "David Estes",
+    "series": "The Fatemarked Epic",
+    "seriesNumber": "1",
+    "pages": 494,
+    "yearReleased": 2017
+  },
+  {
+    "slug": "godblind-stephens",
+    "title": "Godblind",
+    "author": "Anna Stephens",
+    "series": "The Godblind Trilogy",
+    "seriesNumber": "1",
+    "pages": 408,
+    "yearReleased": 2017
+  },
+  {
+    "slug": "darksoul-stephens",
+    "title": "Darksoul",
+    "author": "Anna Stephens",
+    "series": "The Godblind Trilogy",
+    "seriesNumber": "2",
+    "pages": 401,
+    "yearReleased": 2018
+  },
+  {
+    "slug": "the-whitefire-crossing-schafer",
+    "title": "The Whitefire Crossing",
+    "author": "Courtney Schafer",
+    "series": "Shattered Sigil",
+    "seriesNumber": "1",
+    "pages": 375,
+    "yearReleased": 2011
+  },
+  {
+    "slug": "the-tainted-city-schafer",
+    "title": "The Tainted City",
+    "author": "Courtney Schafer",
+    "series": "Shattered Sigil",
+    "seriesNumber": "2",
+    "pages": 402,
+    "yearReleased": 2012
+  },
+  {
+    "slug": "the-master-of-whitestorm-wurts",
+    "title": "The Master of Whitestorm",
+    "author": "Janny Wurts",
+    "series": "N/A",
+    "seriesNumber": "N/A",
+    "pages": 418,
+    "yearReleased": 1992
+  },
+  {
+    "slug": "lunatic-s-landing-kirrin",
+    "title": "Lunatic's Landing",
+    "author": "Kyle Kirrin",
+    "series": "The Ripple System",
+    "seriesNumber": "6",
+    "pages": 550,
+    "yearReleased": 2025
+  },
+  {
+    "slug": "empire-in-black-and-gold-tchaikovsky",
+    "title": "Empire in Black and Gold",
+    "author": "Adrian Tchaikovsky",
+    "series": "Shadows of the Apt",
+    "seriesNumber": "1",
+    "pages": 612,
+    "yearReleased": 2008
+  },
+  {
+    "slug": "dragonfly-falling-tchaikovsky",
+    "title": "Dragonfly Falling",
+    "author": "Adrian Tchaikovsky",
+    "series": "Shadows of the Apt",
+    "seriesNumber": "2",
+    "pages": 673,
+    "yearReleased": 2009
+  },
+  {
+    "slug": "blood-of-the-mantis-tchaikovsky",
+    "title": "Blood of the Mantis",
+    "author": "Adrian Tchaikovsky",
+    "series": "Shadows of the Apt",
+    "seriesNumber": "3",
+    "pages": 429,
+    "yearReleased": 2009
+  },
+  {
+    "slug": "salute-the-dark-tchaikovsky",
+    "title": "Salute the Dark",
+    "author": "Adrian Tchaikovsky",
+    "series": "Shadows of the Apt",
+    "seriesNumber": "4",
+    "pages": 459,
+    "yearReleased": 2010
+  },
+  {
+    "slug": "the-scarab-path-tchaikovsky",
+    "title": "The Scarab Path",
+    "author": "Adrian Tchaikovsky",
+    "series": "Shadows of the Apt",
+    "seriesNumber": "5",
+    "pages": 692,
+    "yearReleased": 2010
+  },
+  {
+    "slug": "the-sea-watch-tchaikovsky",
+    "title": "The Sea Watch",
+    "author": "Adrian Tchaikovsky",
+    "series": "Shadows of the Apt",
+    "seriesNumber": "6",
+    "pages": 697,
+    "yearReleased": 2011
+  },
+  {
+    "slug": "the-air-war-tchaikovsky",
+    "title": "The Air War",
+    "author": "Adrian Tchaikovsky",
+    "series": "Shadows of the Apt",
+    "seriesNumber": "8",
+    "pages": 646,
+    "yearReleased": 2012
+  },
+  {
+    "slug": "war-master-s-gate-tchaikovsky",
+    "title": "War Master's Gate",
+    "author": "Adrian Tchaikovsky",
+    "series": "Shadows of the Apt",
+    "seriesNumber": "9",
+    "pages": 716,
+    "yearReleased": 2013
+  },
+  {
+    "slug": "seal-of-the-worm-tchaikovsky",
+    "title": "Seal of the Worm",
+    "author": "Adrian Tchaikovsky",
+    "series": "Shadows of the Apt",
+    "seriesNumber": "10",
+    "pages": 614,
+    "yearReleased": 2014
   }
 ];
