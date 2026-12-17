@@ -4,7 +4,8 @@
 	"type": "module",
 	"scripts": {
 		"build": "npx @11ty/eleventy",
-		"export": "ts-node exportScripts/bookExportScript.ts",
+		"export": "ts-node exportScripts/exportImportant.ts",
+		"exportBooks": "ts-node exportScripts/bookExportScript.ts",
 		"exportInventory": "ts-node exportScripts/inventoryExportScript.ts",
 		"exportLists": "ts-node exportScripts/listExportScript.ts",
 		"exportWords": "ts-node exportScripts/wordExportScript.ts",

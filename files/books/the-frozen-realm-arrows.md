@@ -17,18 +17,18 @@ genre: "Fantasy"
 subgenre: "Dystopian"
 isbn: "9798399123318"
 narrator: "Scott Aiello"
-bookOwned: false
-hasSummary: false
+bookOwned: true
+hasSummary: true
 summarySlug: "the-frozen-realm-arrows-summary"
 summarySlugLink: "[[the-frozen-realm-arrows-summary]]"
 hasScore: true
-latestScore: 0
+latestScore: 6
 readCount: 1
-averageScore: 0
-allScores: [0]
+averageScore: 6
+allScores: [6]
 readSlugs: ["the-frozen-realm-arrows-1"]
 readSlugsLinks: ["[[the-frozen-realm-arrows-1]]"]
-currentRead: true
+currentRead: false
 coverSlug: "the-frozen-realm-arrows-cover"
 ---
 
