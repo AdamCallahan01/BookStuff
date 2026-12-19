@@ -1771,5 +1771,363 @@
       "rank": 2,
       "description": ""
     }
+  ],
+  "the-serpent-and-the-wings-of-night-broadbent": [
+    {
+      "recSlug": "a-court-of-thorns-and-roses-maas",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "throne-of-glass-maas",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "daggerspell-kerr": [
+    {
+      "recSlug": "the-fifth-season-jemisin",
+      "rank": 1,
+      "description": ""
+    }
+  ],
+  "children-of-time-tchaikovsky": [
+    {
+      "recSlug": "empire-of-silence-ruocchio",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "dawn-butler",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "we-are-legion-we-are-bob-taylor",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-maze-runner-dashner": [
+    {
+      "recSlug": "wool-howey",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "gregor-the-overlander-collins",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "red-rising-brown",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-book-that-wouldn-t-burn-lawrence": [
+    {
+      "recSlug": "the-fifth-season-jemisin",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-hanging-city-holmberg",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "project-hail-mary-weir": [
+    {
+      "recSlug": "dawn-butler",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "children-of-time-tchaikovsky",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "good-omens-gaiman",
+      "rank": 3,
+      "description": ""
+    },
+    {
+      "recSlug": "leviathan-wakes-corey",
+      "rank": 4,
+      "description": ""
+    }
+  ],
+  "mark-of-the-fool-clarke": [
+    {
+      "recSlug": "sufficiently-advanced-magic-rowe",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "mother-of-learning-arc-1-kurmaic",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "unsouled-wight",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-will-of-the-many-islington": [
+    {
+      "recSlug": "blood-over-bright-haven-wang",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "red-rising-brown",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "dungeon-crawler-carl-dinniman",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "leviathan-wakes-corey": [
+    {
+      "recSlug": "empire-of-silence-ruocchio",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "project-hail-mary-weir",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "children-of-time-tchaikovsky",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "between-two-fires-buehlman": [
+    {
+      "recSlug": "gideon-the-ninth-muir",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "black-sun-roanhorse",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "i-m-not-the-hero-kerper": [
+    {
+      "recSlug": "dissonance-gonnella",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "ritualist-krout",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "occultist-mayes",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-thursday-murder-club-osman": [
+    {
+      "recSlug": "murder-on-the-orient-express-christie",
+      "rank": 1,
+      "description": ""
+    }
+  ],
+  "how-to-be-a-farmer-in-a-fantasy-world-wyatt": [
+    {
+      "recSlug": "legends-lattes-baldree",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-wandering-inn-aba",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "ship-of-magic-hobb": [
+    {
+      "recSlug": "red-seas-under-red-skies-lynch",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-wandering-inn-aba",
+      "rank": 2,
+      "description": "In the later books"
+    }
+  ],
+  "the-city-of-brass-chakraborty": [
+    {
+      "recSlug": "the-lightning-thief-riordan",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-song-of-achilles-miller",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "return-of-the-runebound-professor-actus": [
+    {
+      "recSlug": "elevation-of-mana-a-progression-fantasy-agent",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-umbral-storm-hutson",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "into-the-labyrinth-bierce",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "black-sun-roanhorse": [
+    {
+      "recSlug": "malice-gwynne",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-priory-of-the-orange-tree-shannon",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-ninth-rain-williams",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "empire-of-the-vampire-kristoff": [
+    {
+      "recSlug": "prince-of-thorns-lawrence",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-name-of-the-wind-rothfuss",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "eleventh-cycle-ardalan",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-way-of-renegades-wall": [
+    {
+      "recSlug": "promise-of-blood-mcclellan",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-alloy-of-law-sanderson",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-blade-itself-abercrombie",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-looking-glass-wars-beddor": [
+    {
+      "recSlug": "artemis-fowl-colfer",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-lightning-thief-riordan",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-iron-trial-clare",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "starship-troopers-heinlein": [
+    {
+      "recSlug": "fahrenheit-451-bradbury",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-road-mccathy",
+      "rank": 2,
+      "description": ""
+    }
+  ],
+  "blood-song-ryan": [
+    {
+      "recSlug": "the-white-tower-wisehart",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-rage-of-dragons-winter",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "free-the-darkness-kade",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-crown-conspiracy-sullivan": [
+    {
+      "recSlug": "the-lies-of-locke-lamora-lynch",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "of-blood-and-fire-cahill",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "the-thief-turner",
+      "rank": 3,
+      "description": ""
+    }
+  ],
+  "the-rage-of-dragons-winter": [
+    {
+      "recSlug": "the-umbral-storm-hutson",
+      "rank": 1,
+      "description": ""
+    },
+    {
+      "recSlug": "the-poppy-war-kuang",
+      "rank": 2,
+      "description": ""
+    },
+    {
+      "recSlug": "blood-song-ryan",
+      "rank": 3,
+      "description": ""
+    }
   ]
 }

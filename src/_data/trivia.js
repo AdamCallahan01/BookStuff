@@ -3157,5 +3157,59 @@ export default [
     "answer": "Exodite",
     "difficulty": "Hard",
     "random": false
+  },
+  {
+    "series": "N/A",
+    "author": "Ray Bradbury",
+    "title": "Fahrenheit 451",
+    "question": "How many walls are screens in the Montag's parlor?",
+    "answer": "3",
+    "difficulty": "Easy",
+    "random": true
+  },
+  {
+    "series": "N/A",
+    "author": "Ray Bradbury",
+    "title": "Fahrenheit 451",
+    "question": "How does a mechanical hound track people?",
+    "answer": "Scent",
+    "difficulty": "Medium",
+    "random": true
+  },
+  {
+    "series": "N/A",
+    "author": "Ray Bradbury",
+    "title": "Fahrenheit 451",
+    "question": "What book is Montag at the end?",
+    "answer": "Ecclesiastes",
+    "difficulty": "Medium",
+    "random": true
+  },
+  {
+    "series": "N/A",
+    "author": "Ray Bradbury",
+    "title": "Fahrenheit 451",
+    "question": "What happens to Clarisse?",
+    "answer": "Died",
+    "difficulty": "Easy",
+    "random": true
+  },
+  {
+    "series": "N/A",
+    "author": "Ray Bradbury",
+    "title": "Fahrenheit 451",
+    "question": "In what city did Guy and Mildred meet?",
+    "answer": "Chicago",
+    "difficulty": "Hard",
+    "random": true
+  },
+  {
+    "series": "N/A",
+    "author": "Ray Bradbury",
+    "title": "Fahrenheit 451",
+    "question": "Who are the two friends Mildred has come over?",
+    "answer": "Mrs. Phelps and Mrs. Bowles",
+    "difficulty": "Hard",
+    "random": true
   }
 ];

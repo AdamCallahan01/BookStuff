@@ -5,7 +5,7 @@ readSlug: "seven-surrenders-palmer-1"
 book: "[[seven-surrenders-palmer]]"
 readNumber: 1
 format: "Kindle"
-dateStarted: "12/16/2026"
+dateStarted: "12/18/2026"
 yearRead: 2026
 days: null
 hasReview: true
