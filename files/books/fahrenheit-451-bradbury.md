@@ -17,17 +17,17 @@ genre: "Science Fiction"
 subgenre: "Dystopian"
 isbn: "9780345342966"
 bookOwned: false
-hasSummary: false
+hasSummary: true
 summarySlug: "fahrenheit-451-bradbury-summary"
 summarySlugLink: "[[fahrenheit-451-bradbury-summary]]"
 hasScore: true
-latestScore: 0
+latestScore: 4
 readCount: 1
-averageScore: 0
-allScores: [0]
+averageScore: 4
+allScores: [4]
 readSlugs: ["fahrenheit-451-bradbury-1"]
 readSlugsLinks: ["[[fahrenheit-451-bradbury-1]]"]
-currentRead: true
+currentRead: false
 coverSlug: "fahrenheit-451-bradbury-cover"
 ---
 
